@@ -1,0 +1,29 @@
+{
+  "nama": "Achmad Marcello Subhan",
+  "role": "Game Designer, Creative  Design, Screen Writer, Video Editor",
+  "bio": "Mahasiswa yang memiliki minat di bidang game, desain, dan film yang dimana fokus kepada sisi kreatif di bidang tersebut",
+  "github": "https://github.com/Thiccz732",
+  "proyek": [
+    {
+      "judul": "Koleksi Maul",
+      "deskripsi": "Game explorasi dan edukasi untuk IGDX Bootcamp 2026 untuk mengenalkan satwa endemik asli Papua kepada anak anak umur 5 - 10 tahun dengan target rating IGRS 3+",
+      "tahun": "2026",
+      "tag": [
+        "Unity",
+        "C#"
+      ],
+      "link": "https://github.com/Thiccz732/Project-FairPlay-IGDX"
+    },
+    {
+      "judul": "Porto Builder",
+      "deskripsi": "Aplikasi portofolio yang disabungkan ke web menggunakan bahasa Rust",
+      "tahun": "2026",
+      "tag": [
+        "Rust",
+        "HTML",
+        "CSS"
+      ],
+      "link": "https://github.com/username-kamu/porto-builder"
+    }
+  ]
+}
